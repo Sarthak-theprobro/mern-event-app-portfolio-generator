@@ -1,0 +1,344 @@
+{
+  "portfolios": [
+    {
+      "id": 1,
+      "template": "template1",
+      "basicDetails": {
+        "name": "Emma Foster",
+        "title": "Flight Instructor",
+        "email": "emma.foster@dronetv.com",
+        "phone": "+1 305-555-0192",
+        "location": "Miami, FL",
+        "age": 26,
+        "profileImage": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400"
+      },
+      "hero": {
+        "tagline": "Certified flight instructor providing comprehensive drone pilot training.",
+        "backgroundImage": "https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=1200"
+      },
+      "about": {
+        "bio": "Certified flight instructor providing comprehensive drone pilot training with over 4 years of experience in the field. Passionate about teaching safe and effective drone operations.",
+        "socials": {
+          "linkedin": "https://linkedin.com/in/emmafoster",
+          "twitter": "https://twitter.com/emmafoster",
+          "github": "https://github.com/emmafoster"
+        }
+      },
+      "skills": [
+        "Pilot Training",
+        "Safety Protocols",
+        "Ground School & Simulators",
+        "Practical Flying Sessions",
+        "Flight Dynamics & Stability"
+      ],
+      "services": [
+        {
+          "title": "Drone Pilot Training",
+          "description": "Comprehensive RPAS training programs for aspiring drone pilots and Drone Certification Support.",
+          "icon": "🎓"
+        },
+        {
+          "title": "Safety Protocol Training",
+          "description": "Ground School Modules, Advanced Flight Maneuvers, Industrial Pilot Sessions.",
+          "icon": "🛡️"
+        },
+        {
+          "title": "Flight Simulation",
+          "description": "Hands-on training using advanced flight simulators to prepare for real-world scenarios.",
+          "icon": "🎮"
+        }
+      ],
+      "portfolio": [
+        {
+          "title": "Commercial Pilot Training Program",
+          "description": "Developed comprehensive training curriculum for commercial drone pilots.",
+          "image": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=600"
+        },
+        {
+          "title": "Safety Certification Course",
+          "description": "Created industry-standard safety certification program for drone operators.",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600"
+        },
+        {
+          "title": "Simulator Training Module",
+          "description": "Built advanced simulator training modules for various drone types.",
+          "image": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600"
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "John Smith",
+          "role": "Student Pilot",
+          "quote": "Emma's training helped me pass my certification on the first try. Highly recommended!",
+          "rating": 5
+        },
+        {
+          "name": "Sarah Johnson",
+          "role": "Commercial Operator",
+          "quote": "Best flight instructor I've worked with. Very patient and knowledgeable.",
+          "rating": 5
+        }
+      ],
+      "experience": {
+        "years": 4,
+        "projects": 95
+      },
+      "rating": 4.8
+    },
+    {
+      "id": 2,
+      "template": "template2",
+      "basicDetails": {
+        "name": "Jennifer Park",
+        "title": "Software Engineer",
+        "email": "jennifer.park@techco.com",
+        "phone": "+1 720-555-0145",
+        "location": "Denver, CO",
+        "age": 28,
+        "profileImage": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400"
+      },
+      "hero": {
+        "tagline": "Full-stack developer creating innovative drone control and management systems.",
+        "backgroundImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200"
+      },
+      "about": {
+        "bio": "Full-stack developer with 5 years of experience creating innovative drone control systems and fleet management solutions. Specialized in web development and mobile applications.",
+        "socials": {
+          "linkedin": "https://linkedin.com/in/jenniferpark",
+          "twitter": "https://twitter.com/jenniferpark",
+          "github": "https://github.com/jenniferpark"
+        }
+      },
+      "skills": [
+        "Web Development",
+        "Mobile Apps",
+        "React & Node.js",
+        "Cloud Architecture",
+        "API Development"
+      ],
+      "services": [
+        {
+          "title": "Web Application Development",
+          "description": "Building scalable web applications using modern frameworks and technologies.",
+          "icon": "💻"
+        },
+        {
+          "title": "Mobile App Development",
+          "description": "Creating cross-platform mobile applications for iOS and Android.",
+          "icon": "📱"
+        },
+        {
+          "title": "API Integration",
+          "description": "Designing and implementing RESTful APIs and third-party integrations.",
+          "icon": "🔗"
+        }
+      ],
+      "portfolio": [
+        {
+          "title": "Drone Fleet Manager",
+          "description": "Real-time fleet management system for commercial drone operations.",
+          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600"
+        },
+        {
+          "title": "Flight Control Dashboard",
+          "description": "Intuitive dashboard for monitoring and controlling multiple drones.",
+          "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600"
+        },
+        {
+          "title": "Mobile Pilot App",
+          "description": "Mobile application for drone pilots with real-time telemetry data.",
+          "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600"
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "Michael Chen",
+          "role": "CTO, DroneOps",
+          "quote": "Jennifer delivered an outstanding fleet management system. Exceeded our expectations!",
+          "rating": 5
+        },
+        {
+          "name": "Lisa Anderson",
+          "role": "Product Manager",
+          "quote": "Great communication and technical skills. Would definitely work with her again.",
+          "rating": 4.5
+        }
+      ],
+      "experience": {
+        "years": 5,
+        "projects": 120
+      },
+      "rating": 4.6
+    },
+    {
+      "id": 3,
+      "template": "template1",
+      "basicDetails": {
+        "name": "Kevin Brown",
+        "title": "Software Engineer",
+        "email": "kevin.brown@cloudtech.com",
+        "phone": "+1 206-555-0178",
+        "location": "Seattle, WA",
+        "age": 34,
+        "profileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400"
+      },
+      "hero": {
+        "tagline": "Backend engineer building scalable drone fleet management and monitoring systems.",
+        "backgroundImage": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200"
+      },
+      "about": {
+        "bio": "Backend engineer with 8 years of experience building scalable systems for drone fleet management and real-time monitoring. Expert in cloud architecture and distributed systems.",
+        "socials": {
+          "linkedin": "https://linkedin.com/in/kevinbrown",
+          "twitter": "https://twitter.com/kevinbrown",
+          "github": "https://github.com/kevinbrown"
+        }
+      },
+      "skills": [
+        "Backend Development",
+        "Cloud Architecture",
+        "Python & Java",
+        "Microservices",
+        "Database Design"
+      ],
+      "services": [
+        {
+          "title": "Backend Architecture",
+          "description": "Designing scalable backend systems and microservices architecture.",
+          "icon": "⚙️"
+        },
+        {
+          "title": "Cloud Solutions",
+          "description": "Implementing cloud-native solutions using AWS, Azure, and GCP.",
+          "icon": "☁️"
+        },
+        {
+          "title": "Performance Optimization",
+          "description": "Optimizing application performance and database query efficiency.",
+          "icon": "⚡"
+        }
+      ],
+      "portfolio": [
+        {
+          "title": "Real-time Telemetry System",
+          "description": "Built high-performance telemetry data processing system handling millions of events.",
+          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600"
+        },
+        {
+          "title": "Distributed Flight Logger",
+          "description": "Developed distributed logging system for drone flight data across multiple regions.",
+          "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600"
+        },
+        {
+          "title": "Analytics Platform",
+          "description": "Created analytics platform for drone fleet performance monitoring.",
+          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600"
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "Amanda White",
+          "role": "Engineering Manager",
+          "quote": "Kevin's expertise in backend systems helped us scale our infrastructure efficiently.",
+          "rating": 5
+        },
+        {
+          "name": "Robert Taylor",
+          "role": "DevOps Lead",
+          "quote": "Excellent problem solver with deep knowledge of cloud architecture.",
+          "rating": 4.5
+        }
+      ],
+      "experience": {
+        "years": 8,
+        "projects": 160
+      },
+      "rating": 4.7
+    },
+    {
+      "id": 4,
+      "template": "template2",
+      "basicDetails": {
+        "name": "Lisa Wang",
+        "title": "AI Specialist",
+        "email": "lisa.wang@aitech.com",
+        "phone": "+1 415-555-0199",
+        "location": "San Francisco, CA",
+        "age": 30,
+        "profileImage": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400"
+      },
+      "hero": {
+        "tagline": "AI engineer developing autonomous navigation systems for commercial drones.",
+        "backgroundImage": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200"
+      },
+      "about": {
+        "bio": "AI engineer with 7 years of experience developing autonomous navigation systems and computer vision solutions for commercial drones. Specialized in machine learning and path planning algorithms.",
+        "socials": {
+          "linkedin": "https://linkedin.com/in/lisawang",
+          "twitter": "https://twitter.com/lisawang",
+          "github": "https://github.com/lisawang"
+        }
+      },
+      "skills": [
+        "Autonomous Systems",
+        "Path Planning",
+        "Machine Learning",
+        "Computer Vision",
+        "Python & TensorFlow"
+      ],
+      "services": [
+        {
+          "title": "AI Model Development",
+          "description": "Creating custom AI models for drone navigation and object detection.",
+          "icon": "🤖"
+        },
+        {
+          "title": "Computer Vision",
+          "description": "Implementing computer vision solutions for drone inspection and surveillance.",
+          "icon": "👁️"
+        },
+        {
+          "title": "Path Planning",
+          "description": "Developing intelligent path planning algorithms for autonomous flight.",
+          "icon": "🗺️"
+        }
+      ],
+      "portfolio": [
+        {
+          "title": "Autonomous Navigation System",
+          "description": "Developed AI-powered navigation system for warehouse inspection drones.",
+          "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600"
+        },
+        {
+          "title": "Object Detection Model",
+          "description": "Built real-time object detection model for agricultural monitoring drones.",
+          "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600"
+        },
+        {
+          "title": "Collision Avoidance System",
+          "description": "Created ML-based collision avoidance system for urban drone delivery.",
+          "image": "https://images.unsplash.com/photo-1589149098258-3e9102cd63d3?w=600"
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "David Martinez",
+          "role": "Robotics Director",
+          "quote": "Lisa's AI solutions transformed our drone capabilities. Truly impressive work!",
+          "rating": 5
+        },
+        {
+          "name": "Emily Cooper",
+          "role": "Research Lead",
+          "quote": "Outstanding expertise in autonomous systems and machine learning.",
+          "rating": 4.8
+        }
+      ],
+      "experience": {
+        "years": 7,
+        "projects": 110
+      },
+      "rating": 4.8
+    }
+  ]
+}
